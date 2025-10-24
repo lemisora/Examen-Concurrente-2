@@ -1,3 +1,5 @@
+package Hospital;
+
 import javax.swing.*;
 import javax.swing.border.TitledBorder;
 import javax.swing.border.EmptyBorder;
