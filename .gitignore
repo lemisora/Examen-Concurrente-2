@@ -1,0 +1,31 @@
+# Archivos a ignorar para proyectos Java en IntelliJ IDEA
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Directorios de salida de compilación
+/target/ # Maven
+/build/  # Gradle/Ant
+/out/    # IntelliJ IDEA
+
+# Archivos de clase compilados
+*.class
+
+# Archivos de paquete y artefactos
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Archivos de log
+*.log
+
+# Archivos temporales
+*.bak
+*~
